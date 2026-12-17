@@ -1,0 +1,20 @@
+STOCK PORTFOLIO REPORT
+======================
+
+Stock: AAPL
+Quantity: 50
+Price per share: 180
+Investment: 9000
+
+Stock: TSLA
+Quantity: 5
+Price per share: 250
+Investment: 1250
+
+Stock: GOOGL
+Quantity: 7
+Price per share: 140
+Investment: 980
+
+======================
+Total Portfolio Investment: 11230
